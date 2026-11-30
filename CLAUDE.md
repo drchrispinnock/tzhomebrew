@@ -54,7 +54,7 @@ To test the packaging without a real build, point `--tree` at a fake tree. It ne
 - The DAL trusted setup is 576 MB (g1 192 MB, g2 384 MB), so it is its own formula and `octez-dal-node` is about 49 MB.
 - Verified with stripped binaries: `octez-node` started as a LaunchAgent found the zcash params through `XDG_DATA_DIRS`, ran, and shut down cleanly on `brew services stop`.
 
-- **Published state:** octez-v25.3 for arm64 and x86_64 (tap commit 19eb487). Homebrew has no Intel bottles (Intel is Tier 3 since September 2026), so on Intel the linked libraries and their build tools (cmake etc.) are compiled from source at install time. We decided not to bundle them into the tarballs, so that Homebrew keeps updating them, not us.
+- **Published state:** octez-v26.0 for arm64 and x86_64, octez-smart-rollup-node 20261130 and octez-evm-node 0.69 for arm64 (tap commit dfc5ef1). Homebrew has no Intel bottles (Intel is Tier 3 since September 2026), so on Intel the linked libraries and their build tools (cmake etc.) are compiled from source at install time. We decided not to bundle them into the tarballs, so that Homebrew keeps updating them, not us.
 
 ## Homebrew 7 specifics (verified on 7.0.13)
 
